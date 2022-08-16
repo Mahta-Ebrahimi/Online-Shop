@@ -3,7 +3,7 @@ const Service = ({icon,service,text}) => {
         <div>
             <img src={icon} alt="" />
                 <div>
-                    <p>{service}</p>
+                    <p className="font-bold">{service}</p>
                     <p>{text}</p>
                 </div>
             
