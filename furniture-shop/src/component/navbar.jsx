@@ -1,12 +1,13 @@
 import {Link } from "react-router-dom";
-const Navbar = (item) => {
-    return ( 
-        <div>
-          {/* <Link to="#" href="" >{item}</Link>
-          <Link to="#" href="" >{item}</Link>
-          <Link to="#" href="" >{item}</Link>
-          <Link to="#" href="" >{item}</Link> */}
+import {AiOutlineHeart} from 'react-icons/ai'
+import {TbShoppingCart} from 'react-icons/tb';
+import SearchBar from "../component/searchBar";
 
+
+const Navbar = ({item}) => {
+    return ( 
+        <div className="flex ml-10">
+       <a href="">{item}</a>
         </div>
      );
 }

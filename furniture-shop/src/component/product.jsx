@@ -8,8 +8,8 @@ const Product = ({image,model,description,price}) => {
             <div className=" bg-slate-200 mb-8">
             <h2 className=" font-bold">{model}</h2>
             <p>{description}</p>
+            <p className=" font-bold">Rp {price}</p>
             
-            Rp {price}
 
             </div>
 
